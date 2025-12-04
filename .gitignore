@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# uv
+.python-version
+
+# Inputs - may contain sensitive data
+inputs/*
+!inputs/.gitkeep
+
+# Reports - may contain sensitive data
+reports/*
+!reports/.gitkeep
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
